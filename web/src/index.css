@@ -1,0 +1,59 @@
+@import "@fontsource/barlow/400.css";
+@import "@fontsource/barlow/500.css";
+@import "@fontsource/barlow/600.css";
+@import "@fontsource/barlow/700.css";
+@import "@fontsource/barlow-condensed/600.css";
+@import "@fontsource/barlow-condensed/700.css";
+@import "@fontsource/barlow-condensed/800-italic.css";
+@import "tailwindcss";
+
+@theme {
+  --color-iron: #0A0B0D;
+  --color-plate: #14161A;
+  --color-rack: #1D2027;
+  --color-line: #2B2F38;
+  --color-chalk: #F2F1EC;
+  --color-smoke: #A6AAB2;
+  --color-hyper: #2E9BFF;
+  --color-hyper-deep: #0F4C8A;
+  --color-blaze: #F0283C;
+  --color-blaze-deep: #B5121F;
+  --color-go: #3DD68C;
+  --color-warn: #FFB020;
+
+  --font-sans: "Barlow", ui-sans-serif, system-ui, sans-serif;
+  --font-cond: "Barlow Condensed", "Arial Narrow", ui-sans-serif, sans-serif;
+
+  --ease-snap: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+@layer base {
+  html { color-scheme: dark; -webkit-tap-highlight-color: transparent; scroll-padding-top: 80px; }
+  body { @apply bg-iron text-chalk font-sans antialiased; overflow-x: clip; font-size: 16px; line-height: 1.55; }
+  * { min-width: 0; }
+  img { max-width: 100%; }
+  :focus-visible { outline: 2px solid var(--color-hyper); outline-offset: 2px; border-radius: 4px; }
+  input, select, textarea { font-size: 16px; }
+  ::selection { background: var(--color-hyper); color: var(--color-iron); }
+}
+
+@layer components {
+  /* Poster display type: Barlow Condensed 800 italic caps */
+  .display { font-family: var(--font-cond); font-weight: 800; font-style: italic; text-transform: uppercase; line-height: 0.92; letter-spacing: -0.01em; }
+  .num { font-family: var(--font-cond); font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: 0; }
+  /* The slash: -6deg cut taken from the logo X and their poster banners */
+  .cut-b { clip-path: polygon(0 0, 100% 0, 100% calc(100% - 6vw), 0 100%); }
+  .cut-t { clip-path: polygon(0 6vw, 100% 0, 100% 100%, 0 100%); }
+  .slash { transform: skewX(-12deg); }
+  .slash > * { transform: skewX(12deg); }
+  .photo-tint { filter: grayscale(1) contrast(1.08) brightness(0.9); }
+  .band { padding-inline: max(5vw, 16px); }
+  .wrap { max-width: 1240px; margin-inline: auto; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+@keyframes slidein { from { transform: translateY(-8px); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes slideup { from { transform: translateY(16px); opacity: 0; } to { transform: none; opacity: 1; } }
