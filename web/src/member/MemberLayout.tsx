@@ -110,7 +110,7 @@ export default function MemberLayout() {
 
       <div className="relative mx-auto w-full md:w-[390px] md:h-[min(844px,calc(100dvh-64px))] md:rounded-[44px] md:border-[10px] md:border-[#22252b] md:shadow-[0_30px_80px_rgba(0,0,0,.7)] md:overflow-hidden bg-iron flex flex-col min-h-dvh md:min-h-0">
         <header className="flex items-center justify-between px-5 pt-4 pb-2">
-          <span className="inline-flex items-center gap-2"><LogoMark size={26} /><span className="display text-lg">Hyper<span className="text-hyper">X</span></span></span>
+          <span className="inline-flex items-center gap-2"><LogoMark size={28} /><span className="display text-lg">Hyper<span className="text-hyper">X</span></span></span>
           <span className="text-xs text-smoke rounded border border-line px-1.5 py-0.5">App preview · sample data</span>
         </header>
         <div className="flex-1 overflow-y-auto px-5 pb-24 md:pb-20">

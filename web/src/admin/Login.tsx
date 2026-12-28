@@ -1,6 +1,6 @@
 import { useLocation, useNavigate } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
-import { LogoMark } from '../components/Logo'
+import { LogoFull } from '../components/Logo'
 import { Button } from '../components/ui'
 import { DEMO_KEY } from './AdminLayout'
 
@@ -21,8 +21,8 @@ export default function AdminLogin() {
       </div>
       <div className="flex items-center justify-center p-6">
         <div className="w-full max-w-[400px]">
-          <LogoMark size={48} />
-          <h1 className="text-[32px] font-semibold leading-tight mt-6">HyperX owner app</h1>
+          <LogoFull width={168} className="-ml-2" />
+          <h1 className="text-[32px] font-semibold leading-tight mt-4">HyperX owner app</h1>
           <p className="text-smoke mt-2">Renewals, enquiries, trainers, equipment and WhatsApp reminders for HyperX Fitness, Jayanagar, all in one place.</p>
           <p className="lg:hidden mt-5 rounded-[10px] border border-hyper/40 bg-hyper/10 p-3 text-sm"><b>Tip:</b> open this link on a laptop or computer for the full owner experience. It works on a phone too.</p>
           <Button variant="primary" size="lg" className="w-full mt-8" onClick={enter} autoFocus>

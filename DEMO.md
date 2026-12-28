@@ -52,7 +52,7 @@ All data is sample data saved in the visitor's browser. Each browser starts fres
   - Monthly, quarterly and half-yearly prices.
   - Other trainer names, all members, payments and check-ins.
 - **Photos:** cropped from their Google and Instagram for the pitch only. Before anything goes live, get proper photos and their permission.
-- **Logo:** a recreation of their crossed-dumbbell mark. Swap in the real file.
+- **Logo:** their real logo, cut out from their Instagram profile picture (`web/public/img/brand/`). For production, ask for the original high-resolution file.
 
 ## Run it locally
 ```bash

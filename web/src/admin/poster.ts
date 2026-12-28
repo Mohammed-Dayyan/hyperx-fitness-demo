@@ -53,18 +53,15 @@ function slantRect(ctx: CanvasRenderingContext2D, x: number, y: number, w: numbe
   ctx.closePath()
 }
 
-function logo(ctx: CanvasRenderingContext2D, cx: number, cy: number, s: number) {
-  ctx.save()
-  ctx.translate(cx, cy)
-  ctx.lineCap = 'round'
-  ctx.strokeStyle = C.hyper
-  ctx.lineWidth = s * 0.1
-  ctx.beginPath(); ctx.moveTo(-s * 0.25, -s * 0.25); ctx.lineTo(s * 0.25, s * 0.25); ctx.moveTo(s * 0.25, -s * 0.25); ctx.lineTo(-s * 0.25, s * 0.25); ctx.stroke()
-  ctx.fillStyle = C.chalk
-  for (const [x, y, r] of [[-0.33, -0.33, -45], [0.33, 0.33, -45], [0.33, -0.33, 45], [-0.33, 0.33, 45]] as const) {
-    ctx.save(); ctx.translate(x * s, y * s); ctx.rotate((r * Math.PI) / 180); ctx.fillRect(-s * 0.07, -s * 0.12, s * 0.14, s * 0.24); ctx.restore()
-  }
-  ctx.restore()
+let mark: HTMLImageElement | null = null
+function loadMark(): Promise<HTMLImageElement> {
+  if (mark?.complete) return Promise.resolve(mark)
+  return new Promise((res, rej) => {
+    const img = new Image()
+    img.onload = () => { mark = img; res(img) }
+    img.onerror = rej
+    img.src = '/img/brand/logo-mark.png'
+  })
 }
 
 /** Draws a 1080×1350 Instagram portrait poster in the HyperX poster style. */
@@ -98,16 +95,22 @@ export async function drawPoster(canvas: HTMLCanvasElement, d: PosterData) {
   } catch { /* no photo: plain background */ }
 
   // header
-  logo(ctx, 110, 110, 110)
+  let tx = 70
+  try {
+    const m = await loadMark()
+    const mh = 110, mw = mh * (m.width / m.height)
+    ctx.drawImage(m, 56, 52, mw, mh)
+    tx = 56 + mw + 22
+  } catch { /* no logo file: text only */ }
   ctx.fillStyle = C.chalk
   ctx.font = `800 italic 64px ${COND}`
-  ctx.fillText('HYPER', 180, 128)
+  ctx.fillText('HYPER', tx, 122)
   const hw = ctx.measureText('HYPER').width
   ctx.fillStyle = C.hyper
-  ctx.fillText('X', 180 + hw, 128)
+  ctx.fillText('X', tx + hw, 122)
   ctx.fillStyle = C.smoke
   ctx.font = `600 22px Barlow, sans-serif`
-  ctx.fillText('FITNESS GYM · JAYANAGAR', 184, 160)
+  ctx.fillText('FITNESS GYM · JAYANAGAR', tx + 4, 154)
 
   // title
   const title = d.title.toUpperCase()
