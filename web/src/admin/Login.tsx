@@ -15,7 +15,7 @@ export default function AdminLogin() {
   return (
     <div className="min-h-dvh grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
       <div className="relative hidden lg:block overflow-hidden">
-        <img src="/img/floor-gray.jpg" alt="" className="absolute inset-0 size-full object-cover photo-tint opacity-70" />
+        <img src="/img/deadlift.jpg" alt="" className="absolute inset-0 size-full object-cover object-[50%_30%] photo-tint opacity-70" />
         <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(10,11,13,.2),#0A0B0D)]" />
         <p className="absolute left-10 bottom-10 display text-[64px] max-w-[9ch]">Run the floor, not the paperwork.</p>
       </div>

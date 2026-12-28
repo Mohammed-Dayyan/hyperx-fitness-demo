@@ -147,6 +147,10 @@ export function Visit() {
       <div className="wrap grid lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] gap-4">
         <div className="rounded-[10px] border border-line p-6 sm:p-8">
           <h2 className="display text-[clamp(44px,5.5vw,72px)]">Come say hi.</h2>
+          <figure className="mt-6 max-w-[320px]">
+            <img src="/img/storefront.jpg" alt="HyperX Fitness building with the blue HyperX Fitness sign board above the entrance" width={294} height={220} loading="lazy" className="w-full rounded-[10px] border border-line" />
+            <figcaption className="text-sm text-smoke mt-2">Look for the HyperX Fitness board above the entrance.</figcaption>
+          </figure>
           <ul className="mt-8 space-y-5 text-[17px]">
             <li className="flex gap-3"><MapPin className="text-hyper shrink-0 mt-0.5" size={20} /><span>{GYM.address}<br /><span className="text-smoke">{GYM.landmark} · Plus code {GYM.plusCode}</span></span></li>
             <li className="flex gap-3"><Clock className="text-hyper shrink-0 mt-0.5" size={20} /><span>{GYM.opens} – {GYM.closes}<br /><span className="text-smoke text-sm">Closing time from Google. Opening time to be confirmed.</span></span></li>

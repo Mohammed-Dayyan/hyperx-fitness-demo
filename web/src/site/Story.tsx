@@ -40,21 +40,30 @@ export function Floor() {
           <h2 className="display text-[clamp(48px,7vw,96px)]">Clean floor. Kept machines.</h2>
           <p className="text-smoke text-[17px] max-w-[48ch] lg:pb-2">“Spotless” and “well-maintained” are the words members use most in our reviews. Every machine has a service schedule, and broken ones get fixed fast.</p>
         </div>
-        <div className="grid grid-cols-6 grid-rows-[repeat(2,minmax(160px,24vw))] lg:grid-rows-[repeat(2,260px)] gap-2 mt-12">
-          <figure className="relative col-span-6 sm:col-span-4 row-span-1 sm:row-span-2 overflow-hidden rounded-[10px]">
-            <img src="/img/floor-color.jpg" alt="HyperX gym floor with dumbbell racks, benches and mirrors" className="size-full object-cover" />
+        <div className="grid grid-cols-6 auto-rows-[minmax(150px,42vw)] sm:auto-rows-[minmax(170px,22vw)] lg:auto-rows-[230px] gap-2 mt-12">
+          <figure className="relative col-span-6 sm:col-span-4 sm:row-span-2 overflow-hidden rounded-[10px]">
+            <img src="/img/floor-color.jpg" alt="HyperX gym floor with dumbbell racks, benches and mirrors" loading="lazy" className="size-full object-cover" />
+          </figure>
+          <figure className="relative col-span-3 sm:col-span-2 sm:row-span-2 overflow-hidden rounded-[10px]">
+            <img src="/img/deadlift.jpg" alt="Member deadlifting a loaded barbell on the rubber floor" loading="lazy" className="size-full object-cover object-[50%_35%]" />
           </figure>
           <figure className="relative col-span-3 sm:col-span-2 overflow-hidden rounded-[10px]">
-            <img src="/img/bench.jpg" alt="Member on the preacher bench" className="size-full object-cover photo-tint" />
+            <img src="/img/ropes.jpg" alt="Member training with battle ropes" loading="lazy" className="size-full object-cover object-[50%_40%]" />
           </figure>
-          <a href={IG} target="_blank" rel="noreferrer" className="group col-span-3 sm:col-span-2 rounded-[10px] bg-plate border border-line p-5 flex flex-col justify-between hover:border-hyper transition-colors duration-150">
-            <span className="text-smoke text-sm">Reels, offers, workout tips</span>
-            <span className="flex items-end justify-between gap-2">
-              <span className="font-semibold text-[17px] break-all">@{GYM.instagram}</span>
-              <ArrowUpRight className="shrink-0 text-hyper group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-150" />
-            </span>
-          </a>
+          <figure className="relative col-span-3 sm:col-span-2 overflow-hidden rounded-[10px]">
+            <img src="/img/floor-machines.jpg" alt="Row of strength machines on the wood-finish floor" loading="lazy" className="size-full object-cover object-[50%_75%]" />
+          </figure>
+          <figure className="relative col-span-3 sm:col-span-2 overflow-hidden rounded-[10px]">
+            <img src="/img/cardio.jpg" alt="Cardio section with cross-trainers and a training tyre" loading="lazy" className="size-full object-cover" />
+          </figure>
         </div>
+        <a href={IG} target="_blank" rel="noreferrer" className="group mt-2 rounded-[10px] bg-plate border border-line px-5 py-4 flex flex-wrap items-center justify-between gap-x-6 gap-y-1 hover:border-hyper transition-colors duration-150">
+          <span className="text-smoke text-sm">Reels, offers, workout tips</span>
+          <span className="flex items-center gap-2">
+            <span className="font-semibold text-[17px] break-all">@{GYM.instagram}</span>
+            <ArrowUpRight className="shrink-0 text-hyper group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-150" />
+          </span>
+        </a>
         <p className="text-xs text-smoke mt-3">Photos taken from HyperX’s Google and Instagram pages for this demo. To be replaced with proper shoots.</p>
 
         <div className="mt-16 grid sm:grid-cols-2 lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)] gap-10">
