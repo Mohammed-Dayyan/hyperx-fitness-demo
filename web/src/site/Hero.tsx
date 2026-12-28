@@ -88,11 +88,12 @@ function LiveChip({ compact = false }: { compact?: boolean }) {
 export function Hero() {
   return (
     <section id="top" className="relative lg:-mt-16 lg:pt-16 overflow-hidden">
-      {/* desktop photo: right 58%, slanted left edge = the X slash */}
-      <div className="hidden lg:block absolute inset-y-0 right-0 w-[58%] [clip-path:polygon(16%_0,100%_0,100%_100%,0_100%)]">
-        <img src="/img/floor-spot.jpg" alt="A HyperX trainer spotting a member on the dumbbell press, Jayanagar gym floor" className="size-full object-cover object-[50%_70%] photo-tint" />
-        <div className="absolute inset-0 bg-hyper-deep mix-blend-color opacity-70" />
-        <div className="absolute inset-0 bg-[linear-gradient(90deg,#0A0B0D_0%,rgba(10,11,13,.1)_30%,rgba(10,11,13,.15)_70%,rgba(10,11,13,.6)_100%)]" />
+      {/* desktop backdrop: right 58%, slanted left edge = the X slash. Blurred on purpose: it is mood, the sharp photos sit on top. */}
+      <div aria-hidden className="hidden lg:block absolute inset-y-0 right-0 w-[58%] [clip-path:polygon(16%_0,100%_0,100%_100%,0_100%)] bg-hyper-deep">
+        <img src="/img/floor-color.jpg" alt="" className="size-full object-cover scale-110 blur-[6px] grayscale opacity-60" />
+        <div className="absolute inset-0 bg-hyper-deep mix-blend-color" />
+        <div className="absolute inset-0 bg-[linear-gradient(90deg,#0A0B0D_0%,rgba(10,11,13,.35)_35%,rgba(10,11,13,.2)_70%,rgba(10,11,13,.55)_100%)]" />
+        <img src="/img/brand/logo-mark.webp" alt="" className="absolute right-[-6%] top-[8%] w-[70%] opacity-[0.07] grayscale" />
       </div>
 
       <div className="relative band wrap grid lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:min-h-[min(860px,88svh)] lg:items-center pt-7 pb-10 lg:py-10">
@@ -125,8 +126,19 @@ export function Hero() {
           <div className="absolute left-3 right-3 bottom-3"><LiveChip compact /></div>
         </figure>
 
-        <div className="hidden lg:flex justify-end self-end pb-4">
-          <LiveChip />
+        {/* desktop photos: real HyperX members at near-native size, so they stay sharp */}
+        <div className="hidden lg:block relative h-[min(720px,78svh)] self-center -mr-[2vw]">
+          <figure className="absolute right-0 top-0 w-[64%] aspect-[462/790] max-h-[92%] overflow-hidden rounded-[10px] ring-1 ring-white/10 shadow-[0_40px_80px_-24px_rgba(0,0,0,.9)]">
+            <img src="/img/deadlift.jpg" alt="A HyperX member deadlifting a loaded barbell on the gym floor" className="size-full object-cover object-[50%_30%] grayscale contrast-[1.12]" />
+            <div className="absolute inset-0 bg-hyper-deep mix-blend-color opacity-60" />
+          </figure>
+          <figure className="absolute left-0 top-[30%] w-[44%] aspect-[3/4] overflow-hidden rounded-[10px] ring-1 ring-white/10 shadow-[0_40px_80px_-24px_rgba(0,0,0,.9)]">
+            <img src="/img/ropes.jpg" alt="A HyperX member training with battle ropes" className="size-full object-cover object-[50%_40%] grayscale contrast-[1.12]" />
+            <div className="absolute inset-0 bg-hyper-deep mix-blend-color opacity-60" />
+          </figure>
+          <div className="absolute right-[6%] bottom-0">
+            <LiveChip />
+          </div>
         </div>
       </div>
     </section>
