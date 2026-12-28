@@ -15,7 +15,6 @@ const MemberDetail = lazy(() => import('./admin/MemberDetail'))
 const CheckIns = lazy(() => import('./admin/CheckIns'))
 const StaffPage = lazy(() => import('./admin/Staff'))
 const EquipmentPage = lazy(() => import('./admin/Equipment'))
-const Steam = lazy(() => import('./admin/Steam'))
 const Messages = lazy(() => import('./admin/Messages'))
 const Reports = lazy(() => import('./admin/Reports'))
 const MemberLayout = lazy(() => import('./member/MemberLayout'))
@@ -29,7 +28,7 @@ const MBook = lazy(() => import('./member/Book'))
 function useCrossTabSync() {
   useEffect(() => {
     const onStorage = (e: StorageEvent) => {
-      if (e.key === 'hyperx-demo-v1') void useStore.persist.rehydrate()
+      if (e.key === 'hyperx-demo-v2') void useStore.persist.rehydrate()
     }
     window.addEventListener('storage', onStorage)
     return () => window.removeEventListener('storage', onStorage)
@@ -55,7 +54,6 @@ export default function App() {
           <Route path="checkins" element={<CheckIns />} />
           <Route path="staff" element={<StaffPage />} />
           <Route path="equipment" element={<EquipmentPage />} />
-          <Route path="steam" element={<Steam />} />
           <Route path="messages" element={<Messages />} />
           <Route path="reports" element={<Reports />} />
         </Route>

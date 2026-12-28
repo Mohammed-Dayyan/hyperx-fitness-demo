@@ -118,7 +118,7 @@ export interface Equipment {
   id: ID
   gymId: ID
   name: string
-  zone: 'Cardio' | 'Strength' | 'Free weights' | 'CrossFit' | 'Steam & showers' | 'Facility'
+  zone: 'Cardio' | 'Strength' | 'Free weights' | 'CrossFit' | 'Facility'
   qty: number
   bought: ISODate
   lastService: ISODate

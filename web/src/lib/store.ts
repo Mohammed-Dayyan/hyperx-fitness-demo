@@ -259,7 +259,7 @@ export const useStore = create<Store>()(
         })),
     }),
     {
-      name: 'hyperx-demo-v1',
+      name: 'hyperx-demo-v2',
       version: 1,
       storage: createJSONStorage(() => localStorage),
       partialize: (s) => {

@@ -106,7 +106,7 @@ export function Hero() {
             Therapy, but make it heavy.
           </h1>
           <p className="text-[17px] sm:text-[19px] text-chalk/85 mt-4 lg:mt-6 max-w-[46ch] leading-relaxed">
-            A clean, well-kept strength gym in 1st Block Jayanagar, near Madhavan Park. Trainers who fix your form. Steam after.
+            A clean, well-kept strength gym in 1st Block Jayanagar, near Madhavan Park. Trainers who fix your form. Hot showers after.
           </p>
           <div className="flex flex-wrap items-center gap-x-5 gap-y-3 mt-6 lg:mt-8">
             <button onClick={() => scrollToJoin()} className="h-14 px-7 max-sm:w-full rounded bg-blaze text-white text-[17px] font-semibold hover:bg-[#ff3b4e] active:scale-[0.98] transition-[background,transform] duration-150">
@@ -149,7 +149,7 @@ export function ProofRow() {
   const facts = [
     { big: '5.0★', small: `${GYM.reviewCount} Google reviews, not one below five` },
     { big: '₹24.65', small: 'a day on the yearly plan' },
-    { big: 'Steam', small: 'and hot showers after every session' },
+    { big: 'Roman', small: 'the coach members name in their reviews' },
     { big: '9 PM', small: 'closing time, so after-office sessions work' },
   ]
   return (

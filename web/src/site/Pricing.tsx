@@ -20,7 +20,7 @@ export function Pricing() {
             <h2 className="display text-[clamp(52px,8vw,112px)]">Under ₹25 a day.</h2>
           </div>
           <p className="text-smoke text-[18px] max-w-[52ch] lg:pb-3">
-            One price covers the gym floor, CrossFit corner, cycling, steam, showers, a BMI check and a diet plan written for your goal. No hidden “registration fee”.
+            One price covers the gym floor, CrossFit corner, cycling, showers, a BMI check and a diet plan written for your goal. No hidden “registration fee”.
           </p>
         </div>
 

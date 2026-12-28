@@ -9,7 +9,7 @@ const PATHS: Record<Goal, { name: string; line: string; plan: string[] }> = {
   loss: {
     name: 'Lose weight',
     line: 'Strength 3 days, cycling and CrossFit conditioning 2 days, and a diet you can actually follow at home.',
-    plan: ['Body check and BMI on day one', 'Diet plan around your usual Indian meals, veg or non-veg', 'Weigh-in every Saturday with your trainer', 'Steam after leg day'],
+    plan: ['Body check and BMI on day one', 'Diet plan around your usual Indian meals, veg or non-veg', 'Weigh-in every Saturday with your trainer', 'Plan adjusted every month as you progress'],
   },
   gain: {
     name: 'Gain weight & muscle',

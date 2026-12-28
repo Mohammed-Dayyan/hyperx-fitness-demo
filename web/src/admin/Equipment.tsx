@@ -8,7 +8,7 @@ import { PageHead } from './AdminLayout'
 import { Figure, FigureRow } from './manage/shared'
 import type { Equipment } from '../lib/types'
 
-const ZONES: Equipment['zone'][] = ['Cardio', 'Strength', 'Free weights', 'CrossFit', 'Steam & showers', 'Facility']
+const ZONES: Equipment['zone'][] = ['Cardio', 'Strength', 'Free weights', 'CrossFit', 'Facility']
 const STATUS = {
   ok: { label: 'OK', tone: 'go' as const },
   due: { label: 'Service due', tone: 'warn' as const },

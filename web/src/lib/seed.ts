@@ -149,9 +149,9 @@ export const AUTOMATIONS: Automation[] = [
     id: 'a_bday', gymId: G, name: 'Birthday wish', when: 'On the member’s birthday, 8 am', channel: 'WhatsApp', enabled: true, sent30d: 11,
     outcome: 'Small touch members talk about',
     templates: {
-      en: 'Happy birthday {name}! 🎂 Your steam session today is on us. — Team HyperX',
-      kn: 'ಜನ್ಮದಿನದ ಶುಭಾಶಯಗಳು {name}! 🎂 ಇಂದು ನಿಮ್ಮ ಸ್ಟೀಮ್ ಸೆಷನ್ ಉಚಿತ. — ಟೀಮ್ HyperX',
-      hi: 'जन्मदिन मुबारक {name}! 🎂 आज आपका स्टीम सेशन फ्री है। — टीम HyperX',
+      en: 'Happy birthday {name}! 🎂 Wishing you a strong year ahead. See you on the floor. — Team HyperX',
+      kn: 'ಜನ್ಮದಿನದ ಶುಭಾಶಯಗಳು {name}! 🎂 ಈ ವರ್ಷ ನಿಮಗೆ ಇನ್ನಷ್ಟು ಶಕ್ತಿ ಸಿಗಲಿ. — ಟೀಮ್ HyperX',
+      hi: 'जन्मदिन मुबारक {name}! 🎂 आपका आने वाला साल और भी दमदार हो। — टीम HyperX',
     },
   },
   {
@@ -324,7 +324,7 @@ export function buildSeed(): SeedState {
   const leadNames = ['Suraj P.', 'Bhavya S.', 'Rehan A.', 'Tarun G.', 'Nisha K.', 'Vivek H.', 'Chandan R.', 'Pallavi M.', 'Aftab K.', 'Sagar N.', 'Lavanya B.', 'Sunil T.', 'Madhu G.', 'Rithvik S.', 'Uzma F.', 'Prateek J.', 'Sowmya D.', 'Ganesh V.']
   const stages: LeadStage[] = ['new', 'new', 'new', 'new', 'trial', 'trial', 'trial', 'visited', 'visited', 'visited', 'joined', 'joined', 'joined', 'joined', 'lost', 'lost', 'new', 'trial']
   const leadSrc: LeadSource[] = ['Instagram', 'Instagram', 'Instagram', 'Google', 'Walk-in', 'Website', 'Referral']
-  const leadNotes = ['Wants evening batch', 'Asked about steam', 'Student, asked about quarterly', 'Back pain, wants a trainer', 'Coming with a friend', 'Saw the New Year post', 'Wants weight-gain diet', 'Ladies-time question', '']
+  const leadNotes = ['Wants evening batch', 'Asked about personal training', 'Student, asked about quarterly', 'Back pain, wants a trainer', 'Coming with a friend', 'Saw the New Year post', 'Wants weight-gain diet', 'Ladies-time question', '']
   const leads: Lead[] = leadNames.map((name, i) => {
     const stage = stages[i]!
     const created = new Date(now.getTime() - int(1, 14 * 24) * 3600000)
@@ -370,8 +370,7 @@ export function buildSeed(): SeedState {
     eq('e_bench', 'Flat / incline benches', 'Free weights', 8, 700, 150, 180),
     eq('e_db', 'Dumbbells 2.5–50 kg', 'Free weights', 1, 700, 120, 180),
     eq('e_bar', 'Olympic barbells + plates', 'Free weights', 6, 700, 120, 180),
-    eq('e_steam', 'Steam generator', 'Steam & showers', 1, 500, 26, 30, { amcUntil: addDays(T, 140), vendor: 'SteamTech Services' }),
-    eq('e_shower', 'Showers + geysers', 'Steam & showers', 4, 700, 45, 60),
+    eq('e_shower', 'Showers + geysers', 'Facility', 4, 700, 45, 60),
     eq('e_ac', 'Air conditioners', 'Facility', 4, 700, 80, 90, { amcUntil: addDays(T, 62), vendor: 'CoolCare' }),
     eq('e_ro', 'RO water dispenser', 'Facility', 1, 700, 29, 30),
   ]

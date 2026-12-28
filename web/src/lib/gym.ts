@@ -24,8 +24,8 @@ export const GYM = {
     sign: 'Stronger every day.',
     triad: 'Train smart · Stay healthy · Live stronger',
   },
-  services: ['Strength training', 'CrossFit', 'Cycling', 'Dance fitness', 'Steam'],
-  facilities: ['Weight loss', 'Weight gain', 'Customised diet plan', 'BMI check', 'Modern equipment', 'Certified trainers', 'Steam', 'Shower'],
+  services: ['Strength training', 'CrossFit', 'Cycling', 'Dance fitness'],
+  facilities: ['Weight loss', 'Weight gain', 'Customised diet plan', 'BMI check', 'Modern equipment', 'Certified trainers', 'Shower'],
 } as const
 
 export const GST_RATE = 0.18

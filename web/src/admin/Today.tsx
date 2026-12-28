@@ -59,7 +59,7 @@ export default function Today() {
     d.trialsToday.length > 0 && { icon: CalendarCheck, tone: 'hyper', title: `${d.trialsToday.length} free trial${d.trialsToday.length > 1 ? 's' : ''} today`, body: d.trialsToday.map((l) => `${l.name} at ${l.trialTime}`).join(' · '), action: <Link to="/admin/leads"><Button size="sm">View</Button></Link> },
     d.broken.length > 0 && { icon: Wrench, tone: 'blaze', title: `${d.broken.length} machine${d.broken.length > 1 ? 's' : ''} reported broken`, body: d.broken.map((e) => e.issues.find((i) => !i.resolved)?.note).join(' · '), action: <Link to="/admin/equipment"><Button size="sm">Open equipment</Button></Link> },
     d.quiet.length > 0 && { icon: Moon, tone: 'warn', title: `${d.quiet.length} paid members haven’t come in 10+ days`, body: 'These are the people who quietly don’t renew. A personal check-in is the cheapest way to keep them.', action: <Button size="sm" onClick={nudgeQuiet}>Check in on them</Button> },
-    d.bdays.length > 0 && { icon: Cake, tone: 'go', title: `${d.bdays.map((m) => m.name.split(' ')[0]).join(', ')}’s birthday today`, body: 'Wish them and offer a free steam session.', action: <Button size="sm" onClick={wishAll}>Send wish</Button> },
+    d.bdays.length > 0 && { icon: Cake, tone: 'go', title: `${d.bdays.map((m) => m.name.split(' ')[0]).join(', ')}’s birthday today`, body: 'A personal WhatsApp wish from the gym. Small touches like this keep members coming back.', action: <Button size="sm" onClick={wishAll}>Send wish</Button> },
   ].filter(Boolean) as { icon: typeof Wrench; tone: string; title: string; body: string; action: React.ReactNode }[]
 
   return (

@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Link, NavLink, Navigate, Outlet, useLocation } from 'react-router-dom'
 import {
-  LayoutDashboard, RefreshCcw, Megaphone, Star, UserPlus, Users, ScanLine, IdCard, Dumbbell, Flame, MessageCircle, BarChart3, Menu, X, ExternalLink, RotateCcw, Smartphone, Monitor,
+  LayoutDashboard, RefreshCcw, Megaphone, Star, UserPlus, Users, ScanLine, IdCard, Dumbbell, MessageCircle, BarChart3, Menu, X, ExternalLink, RotateCcw, Smartphone, Monitor,
 } from 'lucide-react'
 import { Logo } from '../components/Logo'
 import { useStore } from '../lib/store'
@@ -39,7 +39,6 @@ const NAV: { group: string; items: NavItem[] }[] = [
     { to: '/admin/members', label: 'Members', icon: Users },
     { to: '/admin/staff', label: 'Trainers & staff', icon: IdCard },
     { to: '/admin/equipment', label: 'Equipment', icon: Dumbbell, badge: 'equipment' },
-    { to: '/admin/steam', label: 'Steam room', icon: Flame },
     { to: '/admin/reports', label: 'Reports', icon: BarChart3 },
   ] },
 ]

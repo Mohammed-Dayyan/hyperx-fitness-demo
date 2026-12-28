@@ -9,7 +9,7 @@ const TABS = [
   { to: '/app/workout', label: 'Workout', icon: Dumbbell, what: 'Today’s plan from Coach Roman. Last week’s weights are pre-filled, so members just tick sets.' },
   { to: '/app/progress', label: 'Progress', icon: TrendingUp, what: 'Weight chart towards the goal, BMI, and an attendance calendar.' },
   { to: '/app/diet', label: 'Diet', icon: Salad, what: 'The diet plan the trainer set, meal by meal, with calories and protein.' },
-  { to: '/app/book', label: 'Book', icon: CalendarClock, what: 'Book a PT session or a steam slot. No more crowding at the steam room door.' },
+  { to: '/app/book', label: 'Book', icon: CalendarClock, what: 'Book a one-on-one session with Coach Roman. He gets a WhatsApp alert.' },
 ]
 
 const FULL = [

@@ -145,7 +145,7 @@ export async function drawPoster(canvas: HTMLCanvasElement, d: PosterData) {
 
   // facilities
   ctx.font = `600 30px Barlow, sans-serif`
-  const fac = ['Certified trainers', 'Diet plan', 'Steam & shower', 'BMI check']
+  const fac = ['Certified trainers', 'Diet plan', 'Modern equipment', 'BMI check']
   let fx = 72
   for (const f of fac) {
     ctx.fillStyle = C.hyper

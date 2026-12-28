@@ -40,7 +40,7 @@ All data is sample data saved in the visitor's browser. Each browser starts fres
    - The real-feeling open issue: "Treadmill 3 belt slipping".
    - Report a problem: the owner SMS preview appears.
    - Tie it back to their reviews, which praise well-maintained equipment.
-8. **Member app (`/app`).** Workout logging with last week's weights, the weight-loss chart, Coach Roman's diet plan, and steam booking.
+8. **Member app (`/app`).** Workout logging with last week's weights, the weight-loss chart, Coach Roman's diet plan, and booking a session with Coach Roman.
 
 ## What's real vs sample
 - **Real (from Google / Instagram):**
